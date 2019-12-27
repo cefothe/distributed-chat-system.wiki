@@ -4,6 +4,9 @@ Chatbot system attracts huge interest in recent years in many different fields i
 ![](https://github.com/cefothe/distributed-chat-system/blob/master/documentation/images/system_architecture.jpeg)
 The system architecture of the distributed chatbot for the supply chain suggested in the paper is shown in Fig. The system consists of five microservices:
     • Chat Service: responsible for web socket communication between the user interface and bot.
+
     • Bot Service: analyzes the user's message, constructs a request to retrieve the necessary information, and provides the user in a comprehensible manner.
+
     • NLU Service: analyzes the user's message, extracts information about the intent of the user and the objects that enrich the information about the intent.
+
     • Supply Chain Service: contains information about orders and supplies to users.
